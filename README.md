@@ -162,21 +162,3 @@ Dự án tuân thủ nghiêm ngặt quy trình phát triển phần mềm chất
 
 ---
 
-## 📋 7. Kịch Bản Thuyết Trình Bảo Vệ Đồ Án (5-Step Defense Script)
-
-1. **Bước 1 - Khách Hàng Mua Sắm:** Truy cập trang chủ, xem bộ sưu tập Blind Box, xem chi tiết mô hình Labubu, chọn mua hộp lẻ hoặc nguyên set, thêm vào giỏ hàng.
-2. **Bước 2 - Đột Phá Bốc Hộp POP NOW:** Vào menu POP NOW, bốc hộp ảo, trải nghiệm đếm ngược giữ hộp 5 phút, mở xem nhân vật trúng, cất vào Tủ ảo Virtual Cabinet.
-3. **Bước 3 - Đặt Hàng & Thanh Toán VietQR Tự Động:** Vào Checkout, chọn địa chỉ hành chính 2 cấp mới (Hà Nội &rarr; Phường Hàng Trống), chọn thanh toán SePay QR, quét mã thanh toán, đơn hàng tự động chuyển sang `PROCESSING`.
-4. **Bước 4 - Tra Cứu Vận Đơn Khách Vãng Lai:** Truy cập `/order-tracking`, nhập mã đơn hàng và SĐT nhận hàng, theo dõi tiến trình vận đơn trực quan.
-5. **Bước 5 - Quản Trị Viên Xử Lý Đơn & Kho Hàng:** Đăng nhập Admin qua nút 1-Click:
-   * Vào **Kho hàng Art Toy** (`/admin/products`): Sửa nhanh tồn kho inline.
-   * Vào **Kiểm soát tồn kho** (`/admin/inventory`): Dùng modal Điều chỉnh đưa tồn kho về mức 5, kích hoạt trạng thái `SẮP HẾT HÀNG`.
-   * Vào **Báo cáo doanh thu** (`/admin/reports`): Xem biểu đồ phân bổ SePay vs COD và bảng cuộn 10 ngày.
-   * Vào **Khuyến mãi** (`/admin/coupons`): Tạo mã giảm giá mới `POPVIP2026`.
-   * Vào **Hỗ trợ** (`/admin/support`): Xử lý phản hồi từ form tai nghe của khách hàng.
-
----
-
-## 📄 8. Bản Quyền & Giấy Phép
-Dự án được thực hiện phục vụ mục đích học tập và bảo vệ đồ án tốt nghiệp ngành Công Nghệ Thông Tin.  
-Bản quyền thuộc về nhóm phát triển **PopWorld Team**.
